@@ -1,0 +1,14 @@
+name: release-please
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  release-please:
+    uses: wompi-co/github-workflows-templates/.github/workflows/release-please.yaml@81c376e4f38af1f90403dc268b4aa91c0aa0ad3a # v1.0.0
